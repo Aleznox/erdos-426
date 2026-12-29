@@ -86,5 +86,5 @@ as the C program's on 50 fixed dense subgraphs of G
   repository found (`palmentropyc/erdos-426`) concerns a hypergraph
   generalisation, not finite values.
 
-AI assistance (Claude, Anthropic) declared: the search, computation
+AI assistance (Muse, Meta) declared: the search, computation
 and code were produced with AI assistance.
