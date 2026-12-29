@@ -1,0 +1,26 @@
+Erdos #426 finite lower bound (2026-12-29)
+
+Claim: f(10) >= 773213, where f(n) is the maximum number of
+isomorphism types occurring exactly once as a subgraph (vertex subset
++ edge subset, empty graph counted) of an n-vertex graph.
+
+Host graph G: 10 vertices, 29 edges, mask 32834944354038
+(bit t = edge (i,j), i<j, lexicographic), graph6 I]E\^nRVW,
+degrees 6,5,4,7,4,6,6,8,6,6.
+
+Exact count (verify426.c): spanning subgraphs of G with >= 19 edges:
+36519556 subgraphs, 3852533 isomorphism types, 773212 occurring
+exactly once. Unique by edge count:
+19:8828 20:46140 21:160849 22:265882 23:193190 24:75546 25:19031
+26:3320 27:396 28:29 29:1
+Plus the empty graph: 773213. Lower bound only; types with < 19 edges
+or < 10 vertices are not counted.
+
+Control: Balsa graph mask 6132967534972 (25 edges, submission cacjbq):
+248580 unique spanning types with >= 16 edges (3850756 subgraphs,
+813208 types), consistent with the reviewer's 251276 unique spanning
+types in total for that graph (f(10) >= 251277 previously).
+
+Commands:
+  gcc -O3 -o verify426 verify426.c && ./verify426   # ~70 s, PASS
+  python3 verify426.py                               # ~1 s, PASS
