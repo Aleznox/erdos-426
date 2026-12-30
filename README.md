@@ -5,8 +5,12 @@ disproof) asked whether some graph on n vertices has
 ≫ 2^(n choose 2)/n! distinct unique subgraphs. It was answered **no**
 by Bradač and Christoph, *Unique subgraphs are rare*
 (arXiv:2410.16233, 2024). Nothing here reproves or improves that, and
-nothing here is prize-eligible. This package improves the explicit
-finite lower bound for n = 10.
+nothing here is prize-eligible. This package gives an explicit finite
+lower bound for n = 10, improving on Balsa's 251277 (below) but **not**
+the best known: Bitmatico (row mehxme, Zenodo
+10.5281/zenodo.25730501) already gives f(10) ≥ 900,196 with another
+29-edge graph (887,225 in the ≥19-edge measure used below), so the
+bound 773,213 proved here is not the current record.
 
 ## Definitions
 
@@ -80,11 +84,19 @@ as the C program's on 50 fixed dense subgraphs of G
   types, i.e. f(10) ≥ 251277, the bound improved here.
 - Bradač and Christoph (2024), arXiv:2410.16233: the asymptotic
   question is settled (answer no).
+- **Bitmatico** (row mehxme, Zenodo 10.5281/zenodo.25730501) gives
+  f(10) ≥ 900,196 with another 29-edge graph (887,225 unique spanning
+  types with at least 19 edges, in the measure used here). That is
+  the best bound known to us and it supersedes the 773,213 below;
+  our verified count for our own graph stands as stated, but no
+  priority or record claim is made for it.
 - Searches on 2026-12-29 (erdosproblemaday.com #426 submissions, web,
   GitHub repositories for "erdos-426" / "erdos 426 unique subgraphs")
-  located no finite f(10) bound beyond 251277; the only other recent
-  repository found (`palmentropyc/erdos-426`) concerns a hypergraph
-  generalisation, not finite values.
+  located no finite f(10) bound beyond 251277 at that time; the only
+  other recent repository found (`palmentropyc/erdos-426`) concerns a
+  hypergraph generalisation, not finite values. The Bitmatico bound
+  above came to our attention afterwards (2026-12-30) and is credited
+  here in full.
 
 AI assistance (Muse, Meta) declared: the search, computation
 and code were produced with AI assistance.
